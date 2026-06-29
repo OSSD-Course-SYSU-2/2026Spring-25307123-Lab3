@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "平板端模块描述"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "平板端应用入口能力"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "平板端应用"
+    },
+    {
+      "name": "app_name",
+      "value": "平板应用"
+    },
+    {
+      "name": "device_type",
+      "value": "平板端"
+    }
+  ]
+}

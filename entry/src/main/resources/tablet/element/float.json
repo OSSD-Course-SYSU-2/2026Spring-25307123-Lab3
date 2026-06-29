@@ -1,0 +1,28 @@
+{
+  "float": [
+    {
+      "name": "font_size_title",
+      "value": "32fp"
+    },
+    {
+      "name": "font_size_content",
+      "value": "20fp"
+    },
+    {
+      "name": "padding_standard",
+      "value": "24vp"
+    },
+    {
+      "name": "margin_standard",
+      "value": "16vp"
+    },
+    {
+      "name": "button_height",
+      "value": "56vp"
+    },
+    {
+      "name": "image_size",
+      "value": "150vp"
+    }
+  ]
+}

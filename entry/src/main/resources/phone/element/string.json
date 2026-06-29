@@ -1,0 +1,24 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "手机端模块描述"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "手机端应用入口能力"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "手机端应用"
+    },
+    {
+      "name": "app_name",
+      "value": "手机应用"
+    },
+    {
+      "name": "device_type",
+      "value": "手机端"
+    }
+  ]
+}
